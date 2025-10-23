@@ -1,0 +1,16 @@
+package com.dao;
+
+import java.util.List;
+
+import com.Connection.Employee;
+import com.Exception.EmployeeNotFoundException;
+
+public interface EmployeeDao {
+	void save(Employee  employee);
+	List<Employee> findAll();
+	Employee findById(int id) throws EmployeeNotFoundException;
+
+    void update(Employee employee) throws EmployeeNotFoundException;
+
+    void deleteById(int id) throws EmployeeNotFoundException;
+}
